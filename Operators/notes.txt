@@ -1,0 +1,67 @@
+input() : It is an Input function , which can display 
+the stmts and It can Read values as string and return string
+
+
+
+
+Arithmetic Operators
+    + , - , * , / - divion decimal , // -- floor division % - Rem ** power
+Relational Operators
+>   <   >= <= == !=
+Assigment Operators
+= , +=  -=  *=  /=  //= %= etc...
+Logical Operators
+and or not
+
+    "and" is the logical Operators
+    if all the conditions are true result is true otherwise false
+    Min 2 condtion max any number of con
+con1    con2        con1 and con2
+True    True        True
+True    False       False
+False   True        False
+False   False       False
+
+"or" if all the conditions are false result is false
+otherwise true
+con1     con2         con1 or con2
+True    True            True
+True    False           True
+False   True            True
+False   False           False
+
+
+
+con     !con
+True    False
+False   True
+
+Identity Operators
+Membership Operator
+
+
+                Control statements
+    1. if  - simple if
+            if booleanexp :
+                stmts
+
+                or
+            if(booleanexp):
+                stmts
+    case 1 : if the booleanexp is True Interpreter Executes stmts
+    case 2 : if the booleanexp is False Interpreter will not Executes
+
+    2. if-else
+                if booleanexp :
+                    smts-1
+                else:
+                    stmts-2
+        case 1 : if the booleanexp is True Interpreter executes stmts1
+        case 2 : if the booleanexp is false Interpreter executes stmts2
+
+    3. nested if
+    4. elif-ladder
+    5. Mach Case
+                Loops
+    while
+    for

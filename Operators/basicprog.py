@@ -1,0 +1,5 @@
+# This is basic program for print function(output function)
+print("welcome to sssit")
+print("SSSIT Can Provide Online and Offline Training session")
+print("""Address : KPHB """)
+print('Hyd')
