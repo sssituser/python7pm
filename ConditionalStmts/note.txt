@@ -1,0 +1,43 @@
+Match : It is a selection which can be used execute the selected stmts
+during the execution as per the requirement.
+
+match choice
+
+case const1:
+	stmts1
+case const2:
+	stmts2
+case const3:
+	stmts3
+........
+case_:
+	stmts
+
+
+							Loop Control Structures
+1. While  : It is an Entry controlled Structure, Since It checks the condition
+			before execuing while block stmts.
+
+			if the condition is true Inter preter executes while block stmts
+			and checks the  condition until condition becomes false
+			syx :
+			
+			while con:
+				stmts-1
+			else:
+				stmts-2
+
+
+
+
+
+2. for 
+
+
+
+
+
+
+
+
+
